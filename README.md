@@ -144,7 +144,7 @@ This dashboard provides an overview of the overall sales performance of the busi
 
 **Dashboard Screenshot:**
 
-![Amazon Sales Performance Dashboard](Dashboard_Screenshots/Sales_Performance_Dashboard.png)
+![Amazon Sales Performance Dashboard](Sales_Dashboard.png)
 
 ### Dashboard 2: Customer & Order Dashboard
 
@@ -173,7 +173,7 @@ This dashboard focuses on customer spending patterns, payment methods and order 
 
 **Dashboard Screenshot:**
 
-![Customer and Order Dashboard](Dashboard_Screenshots/Customer_Order_Dashboard.png)
+![Customer and Order Dashboard](Customer_Order_Dashboard.png)
 
 ## 8. Key Business Insights and Findings
 
