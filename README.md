@@ -297,12 +297,9 @@ The project repository is organized as follows:
 Amazon-Sales-Performance-Analysis/
 │
 ├── README.md
-│
-├── Amazon_Sales_Performance_Analysis.xlsx
-│
-└── Dashboard_Screenshots/
-    ├── Sales_Performance_Dashboard.png
-    └── Customer_Order_Dashboard.png
+├── amazon_sales_data.xlsx
+├── Sales_Dashboard.png
+└── Customer_Order_Dashboard.png
 ```
 
 The Excel workbook contains four worksheets:
